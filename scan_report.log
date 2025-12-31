@@ -1,0 +1,80 @@
+[INFO] http://check.torproject.org -> SUCCESS
+[ERR] http://v2c7hq4p25of5y5i.onion -> FAIL: Get "http://v2c7hq4p25of5y5i.onion": socks connect tcp 127.0.0.1:9150->v2c7hq4p25of5y5i.onion:80: unknown error unknown code: 246
+[ERR] http://facebookwkhp9u79casf.onion -> FAIL: Get "http://facebookwkhp9u79casf.onion": socks connect tcp 127.0.0.1:9150->facebookwkhp9u79casf.onion:80: unknown error unknown code: 246
+[ERR] http://duckduckgogg42ot.onion -> FAIL: Get "http://duckduckgogg42ot.onion": socks connect tcp 127.0.0.1:9150->duckduckgogg42ot.onion:80: unknown error unknown code: 246
+[ERR] https://www.nytimes3xbfgragh.onion/ -> FAIL: Get "https://www.nytimes3xbfgragh.onion/": socks connect tcp 127.0.0.1:9150->www.nytimes3xbfgragh.onion:443: unknown error unknown code: 246
+[INFO] http://check.torproject.org -> SUCCESS
+[ERR] http://v2c7hq4p25of5y5i.onion -> FAIL: Get "http://v2c7hq4p25of5y5i.onion": socks connect tcp 127.0.0.1:9150->v2c7hq4p25of5y5i.onion:80: unknown error unknown code: 246
+[ERR] http://facebookwkhp9u79casf.onion -> FAIL: Get "http://facebookwkhp9u79casf.onion": socks connect tcp 127.0.0.1:9150->facebookwkhp9u79casf.onion:80: unknown error unknown code: 246
+[ERR] http://duckduckgogg42ot.onion -> FAIL: Get "http://duckduckgogg42ot.onion": socks connect tcp 127.0.0.1:9150->duckduckgogg42ot.onion:80: unknown error unknown code: 246
+[ERR] https://www.nytimes3xbfgragh.onion/ -> FAIL: Get "https://www.nytimes3xbfgragh.onion/": socks connect tcp 127.0.0.1:9150->www.nytimes3xbfgragh.onion:443: unknown error unknown code: 246
+[INFO] http://check.torproject.org -> SUCCESS
+[ERR] http://v2c7hq4p25of5y5i.onion -> FAIL: Get "http://v2c7hq4p25of5y5i.onion": socks connect tcp 127.0.0.1:9150->v2c7hq4p25of5y5i.onion:80: unknown error unknown code: 246
+[ERR] http://facebookwkhp9u79casf.onion -> FAIL: Get "http://facebookwkhp9u79casf.onion": socks connect tcp 127.0.0.1:9150->facebookwkhp9u79casf.onion:80: unknown error unknown code: 246
+[ERR] http://duckduckgogg42ot.onion -> FAIL: Get "http://duckduckgogg42ot.onion": socks connect tcp 127.0.0.1:9150->duckduckgogg42ot.onion:80: unknown error unknown code: 246
+[ERR] https://www.nytimes3xbfgragh.onion/ -> FAIL: Get "https://www.nytimes3xbfgragh.onion/": socks connect tcp 127.0.0.1:9150->www.nytimes3xbfgragh.onion:443: unknown error unknown code: 246
+[INFO] http://check.torproject.org -> SUCCESS
+[ERR] https://www.nytimes3xbfgragh.onion/ -> FAIL: Get "https://www.nytimes3xbfgragh.onion/": socks connect tcp 127.0.0.1:9150->www.nytimes3xbfgragh.onion:443: unknown error unknown code: 246
+[ERR] https://duckduckgogwfs66ndwbss78osebt3ghvnc643t3ic2462hw33zxb2iqyd.onion/ -> FAIL: Get "https://duckduckgogwfs66ndwbss78osebt3ghvnc643t3ic2462hw33zxb2iqyd.onion/": socks connect tcp 127.0.0.1:9150->duckduckgogwfs66ndwbss78osebt3ghvnc643t3ic2462hw33zxb2iqyd.onion:443: unknown error unknown code: 246
+[ERR] http://keybase5wm436v457t4m6u7j7f5of6gnfshsh63p7qvih6px7p54f7qd.onion/ -> FAIL: Get "http://keybase5wm436v457t4m6u7j7f5of6gnfshsh63p7qvih6px7p54f7qd.onion/": socks connect tcp 127.0.0.1:9150->keybase5wm436v457t4m6u7j7f5of6gnfshsh63p7qvih6px7p54f7qd.onion:80: unknown error unknown code: 246
+[ERR] http://check.torproject.org -> FAIL: Get "https://check.torproject.org/": EOF
+[ERR] https://www.nytimes3xbfgragh.onion/ -> FAIL: Get "https://www.nytimes3xbfgragh.onion/": socks connect tcp 127.0.0.1:9150->www.nytimes3xbfgragh.onion:443: unknown error unknown code: 246
+[ERR] http://v2c7hq4p25of5y5i.onion -> FAIL: Get "http://v2c7hq4p25of5y5i.onion": socks connect tcp 127.0.0.1:9150->v2c7hq4p25of5y5i.onion:80: unknown error unknown code: 246
+[ERR] https://duckduckgogwfs66ndwbss78osebt3ghvnc643t3ic2462hw33zxb2iqyd.onion/ -> FAIL: Get "https://duckduckgogwfs66ndwbss78osebt3ghvnc643t3ic2462hw33zxb2iqyd.onion/": socks connect tcp 127.0.0.1:9150->duckduckgogwfs66ndwbss78osebt3ghvnc643t3ic2462hw33zxb2iqyd.onion:443: unknown error unknown code: 246
+[ERR] http://keybase5wm436v457t4m6u7j7f5of6gnfshsh63p7qvih6px7p54f7qd.onion/ -> FAIL: Get "http://keybase5wm436v457t4m6u7j7f5of6gnfshsh63p7qvih6px7p54f7qd.onion/": socks connect tcp 127.0.0.1:9150->keybase5wm436v457t4m6u7j7f5of6gnfshsh63p7qvih6px7p54f7qd.onion:80: unknown error unknown code: 246
+[ERR] http://torchde3cl7ce77v6shvof6v6vshvshvshvshvshvshvshvshvshvshvd.onion/ -> FAIL: Get "http://torchde3cl7ce77v6shvof6v6vshvshvshvshvshvshvshvshvshvshvd.onion/": socks connect tcp 127.0.0.1:9150->torchde3cl7ce77v6shvof6v6vshvshvshvshvshvshvshvshvshvshvd.onion:80: unknown error unknown code: 246
+[ERR] http://bible4u2lvhac64u3o4uh7akidpxpscl7v7rjofbt26yncc47h37idid.onion/ -> FAIL: Get "http://bible4u2lvhac64u3o4uh7akidpxpscl7v7rjofbt26yncc47h37idid.onion/": socks connect tcp 127.0.0.1:9150->bible4u2lvhac64u3o4uh7akidpxpscl7v7rjofbt26yncc47h37idid.onion:80: unknown error unknown code: 246
+[ERR] http://wasabiukrxmkdgve5kyn367m6467cb7bk3p7gf7z6n6whv6n6whv6n6whv.onion/ -> FAIL: Get "http://wasabiukrxmkdgve5kyn367m6467cb7bk3p7gf7z6n6whv6n6whv6n6whv.onion/": socks connect tcp 127.0.0.1:9150->wasabiukrxmkdgve5kyn367m6467cb7bk3p7gf7z6n6whv6n6whv6n6whv.onion:80: unknown error unknown code: 246
+[INFO] Tor IP doğrulandı
+[INFO] http://check.torproject.org -> SUCCESS
+[ERR] https://www.nytimes3xbfgragh.onion/ -> Get "https://www.nytimes3xbfgragh.onion/": socks connect tcp 127.0.0.1:9150->www.nytimes3xbfgragh.onion:443: unknown error unknown code: 246
+[ERR] http://v2c7hq4p25of5y5i.onion -> Get "http://v2c7hq4p25of5y5i.onion": socks connect tcp 127.0.0.1:9150->v2c7hq4p25of5y5i.onion:80: unknown error unknown code: 246
+[ERR] https://duckduckgogwfs66ndwbss78osebt3ghvnc643t3ic2462hw33zxb2iqyd.onion/ -> Get "https://duckduckgogwfs66ndwbss78osebt3ghvnc643t3ic2462hw33zxb2iqyd.onion/": socks connect tcp 127.0.0.1:9150->duckduckgogwfs66ndwbss78osebt3ghvnc643t3ic2462hw33zxb2iqyd.onion:443: unknown error unknown code: 246
+[ERR] http://keybase5wm436v457t4m6u7j7f5of6gnfshsh63p7qvih6px7p54f7qd.onion/ -> Get "http://keybase5wm436v457t4m6u7j7f5of6gnfshsh63p7qvih6px7p54f7qd.onion/": socks connect tcp 127.0.0.1:9150->keybase5wm436v457t4m6u7j7f5of6gnfshsh63p7qvih6px7p54f7qd.onion:80: unknown error unknown code: 246
+[ERR] http://torchde3cl7ce77v6shvof6v6vshvshvshvshvshvshvshvshvshvshvd.onion/ -> Get "http://torchde3cl7ce77v6shvof6v6vshvshvshvshvshvshvshvshvshvshvd.onion/": socks connect tcp 127.0.0.1:9150->torchde3cl7ce77v6shvof6v6vshvshvshvshvshvshvshvshvshvshvd.onion:80: unknown error unknown code: 246
+[ERR] http://bible4u2lvhac64u3o4uh7akidpxpscl7v7rjofbt26yncc47h37idid.onion/ -> Get "http://bible4u2lvhac64u3o4uh7akidpxpscl7v7rjofbt26yncc47h37idid.onion/": socks connect tcp 127.0.0.1:9150->bible4u2lvhac64u3o4uh7akidpxpscl7v7rjofbt26yncc47h37idid.onion:80: unknown error unknown code: 246
+[ERR] http://wasabiukrxmkdgve5kyn367m6467cb7bk3p7gf7z6n6whv6n6whv6n6whv.onion/ -> Get "http://wasabiukrxmkdgve5kyn367m6467cb7bk3p7gf7z6n6whv6n6whv6n6whv.onion/": socks connect tcp 127.0.0.1:9150->wasabiukrxmkdgve5kyn367m6467cb7bk3p7gf7z6n6whv6n6whv6n6whv.onion:80: unknown error unknown code: 246
+[ERR] http://check.torproject.org -> Get "https://check.torproject.org/": EOF
+[ERR] http://expyuzz4wqqyqhjn.onion -> Get "http://expyuzz4wqqyqhjn.onion": socks connect tcp 127.0.0.1:9150->expyuzz4wqqyqhjn.onion:80: unknown error unknown code: 246
+[INFO] http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion -> SUCCESS
+[INFO] Tor IP doğrulandı
+[INFO] http://check.torproject.org -> SUCCESS
+[ERR] http://expyuzz4wqqyqhjn.onion -> Get "http://expyuzz4wqqyqhjn.onion": socks connect tcp 127.0.0.1:9150->expyuzz4wqqyqhjn.onion:80: unknown error unknown code: 246
+[INFO] http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion -> SUCCESS
+[INFO] Tor IP doğrulandı
+[INFO] http://check.torproject.org -> SUCCESS
+[INFO] http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion -> SUCCESS
+[ERR] https://www.nytimes3xbfgragh.onion/ -> Get "https://www.nytimes3xbfgragh.onion/": socks connect tcp 127.0.0.1:9150->www.nytimes3xbfgragh.onion:443: unknown error unknown code: 246
+[ERR] http://expyuzz4wqqyqhjn.onion -> Get "http://expyuzz4wqqyqhjn.onion": socks connect tcp 127.0.0.1:9150->expyuzz4wqqyqhjn.onion:80: unknown error unknown code: 246
+[ERR] http://v2c7hq4p25of5y5i.onion -> Get "http://v2c7hq4p25of5y5i.onion": socks connect tcp 127.0.0.1:9150->v2c7hq4p25of5y5i.onion:80: unknown error unknown code: 246
+[ERR] http://keybase5wm436v457t4m6u7j7f5of6gnfshsh63p7qvih6px7p54f7qd.onion -> Get "http://keybase5wm436v457t4m6u7j7f5of6gnfshsh63p7qvih6px7p54f7qd.onion": socks connect tcp 127.0.0.1:9150->keybase5wm436v457t4m6u7j7f5of6gnfshsh63p7qvih6px7p54f7qd.onion:80: unknown error unknown code: 246
+[ERR] http://torchde3cl7ce77v6shvof6v6vshvof6v6vshvof6v6vshvof6v6vshv.onion -> Get "http://torchde3cl7ce77v6shvof6v6vshvof6v6vshvof6v6vshvof6v6vshv.onion": socks connect tcp 127.0.0.1:9150->torchde3cl7ce77v6shvof6v6vshvof6v6vshvof6v6vshvof6v6vshv.onion:80: unknown error unknown code: 246
+[INFO] Tor IP doğrulandı
+[INFO] http://check.torproject.org -> SUCCESS
+[INFO] http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion -> SUCCESS
+[INFO] Tor IP doğrulandı
+[INFO] http://check.torproject.org -> SUCCESS
+[INFO] http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion -> SUCCESS
+[INFO] Tor IP doğrulandı
+[INFO] http://check.torproject.org -> SUCCESS
+[INFO] http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion -> SUCCESS
+[INFO] https://www.sibervatan.org -> SUCCESS
+[INFO] https://www.oracle.com/tr/cloud/digital-transformation/ -> SUCCESS
+[INFO] https://duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.sap.com%2Fturkey%2Fproducts%2Fartificial%2Dintelligence%2Fwhat%2Dis%2Dmachine%2Dlearning.html&rut=5e70ecd1e5e60de1c4ffd9784b5ae240e27c30b483bc16020caebd7793b747a9 -> SUCCESS
+[INFO] https://www.sap.com/turkey/products/artificial-intelligence/what-is-machine-learning.html -> SUCCESS
+[INFO] https://tr.androidguias.com/gizli-uygulamalar%C4%B1-bul-android/ -> SUCCESS
+[INFO] https://blog.greeden.me/en/2025/08/04/the-complete-notebooklm-guide-from-beginner-to-advanced-everything-about-your-ai-research-notebook/ -> SUCCESS
+[INFO] https://www.neoldu.com.tr/ilginc-deniz-canlilari-53444h.htm -> SUCCESS
+[INFO] https://secromix.com/blog/siber-guvenlikte-kriptografi-sifreleme-sifre-cozme-ve-dijital-imza/ -> SUCCESS
+[INFO] Tor IP doğrulandı
+[INFO] http://check.torproject.org -> SUCCESS
+[INFO] http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion -> SUCCESS
+[INFO] https://www.sibervatan.org -> SUCCESS
+[INFO] https://www.oracle.com/tr/cloud/digital-transformation/ -> SUCCESS
+[INFO] https://duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.sap.com%2Fturkey%2Fproducts%2Fartificial%2Dintelligence%2Fwhat%2Dis%2Dmachine%2Dlearning.html&rut=5e70ecd1e5e60de1c4ffd9784b5ae240e27c30b483bc16020caebd7793b747a9 -> SUCCESS
+[INFO] https://www.sap.com/turkey/products/artificial-intelligence/what-is-machine-learning.html -> SUCCESS
+[INFO] https://tr.androidguias.com/gizli-uygulamalar%C4%B1-bul-android/ -> SUCCESS
+[INFO] https://blog.greeden.me/en/2025/08/04/the-complete-notebooklm-guide-from-beginner-to-advanced-everything-about-your-ai-research-notebook/ -> SUCCESS
+[INFO] https://www.neoldu.com.tr/ilginc-deniz-canlilari-53444h.htm -> SUCCESS
+[INFO] https://secromix.com/blog/siber-guvenlikte-kriptografi-sifreleme-sifre-cozme-ve-dijital-imza/ -> SUCCESS
+[INFO] https://www.wwf.org.tr/kesfet/ormanlar/ -> SUCCESS
