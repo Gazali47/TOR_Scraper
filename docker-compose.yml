@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  # 1. Veritabanı
+  db:
+    image: postgres:15-alpine
+    container_name: cti_db
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password123
+      POSTGRES_DB: darkweb_db
+    volumes:
+      - db_data:/var/lib/postgresql/data
+
+  # 2. Tor Servisi (Arka planda çalışır)
+  tor:
+    image: osminogin/tor-simple
+    container_name: cti_tor
+    ports:
+      - "9050:9050"
+
+  # 3. Web Dashboard
+  web:
+    build: .
+    container_name: cti_web
+    command: ./web_app
+    ports:
+      - "8080:8080"
+    environment:
+      - DB_HOST=db
+    depends_on:
+      - db
+
+  # 4. Scraper (Veri Toplayıcı)
+  scraper:
+    build: .
+    container_name: cti_scraper
+    command: ./scraper_app targets.yaml
+    environment:
+      - DB_HOST=db
+      - TOR_HOST=tor:9050
+    depends_on:
+      - db
+      - tor
+
+volumes:
+  db_data:

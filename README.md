@@ -1,30 +1,26 @@
-TOR Scraper – Go Tabanlı CTI Otomasyon Aracı
+#  Interactive CTI Scraper (Dark Web Threat Intelligence)
 
-Proje Özeti
-Go dili kullanılarak geliştirilen bu araç, Tor ağı üzerinden .onion ve açık internet hedeflerini otomatik tarayarak veri toplar. Fail durumları loglanır ve program kesintisiz çalışır. Amaç: CTI süreçlerinde Collection ve Automation yetkinliği kazandırmak.
+Bu proje, Siber Tehdit İstihbaratı (CTI) süreçlerini otomatize etmek amacıyla geliştirilmiş Docker tabanlı bir araçtır. Dark Web (.onion) ve Surface Web kaynaklarını tarar, verileri analiz eder, anlamlandırır ve bir yönetim paneli (Dashboard) üzerinden görselleştirir.
 
-Kullanılan Teknolojiler: 
-- Go (Golang)
-- net/http + golang.org/x/net/proxy (SOCKS5)
-- os, bufio (dosya işlemleri)
-- Tor Service (SOCKS5 Proxy)
+##  Proje Amacı
+Bir CTI analistinin manuel olarak binlerce siteyi gezmesi ve analiz etmesi imkansızdır. Bu proje, "Toplama (Collection)" ve "İşleme (Processing)" aşamalarını otomatize ederek analistin sadece "Analiz ve Karar" aşamasına odaklanmasını sağlar.
 
-Çalışma Mantığı
-- targets.yaml dosyasındaki URL’ler okunur
-- Tor proxy üzerinden HTTP istekleri gönderilir
-- Başarılı hedeflerden HTML içerik toplanır
-- Erişilemeyen hedefler FAIL olarak loglanır
-- Tüm sonuçlar scan_report.log ve HTML dosyalarında saklanır
+##  Mimari ve Teknolojiler
+Proje **Go (Golang)** dili ile geliştirilmiş olup, mikroservis mimarisine uygun olarak **Docker** üzerinde çalışmaktadır.
 
-Kurulum ve Çalıştırma: Tor çalışıyor olmalı (127.0.0.1:9150)
+| Bileşen | Teknoloji | Açıklama |
+|---|---|---|
+| **Backend & Scraper** | Go 1.23 | Tor ağı üzerinden veri toplar ve işler. |
+| **Frontend & Server** | Go Templates + Bootstrap 5 | Verileri görselleştiren web arayüzü. |
+| **Veritabanı** | PostgreSQL 15 | Toplanan istihbarat verilerinin saklandığı yer. |
+| **Anonimlik** | Tor Proxy (SOCKS5) | IP gizliliği ve .onion erişimi sağlar. |
+| **Altyapı** | Docker Compose | Tüm sistemi tek komutla ayağa kaldırır. |
 
-Go modülü kurulumu:
-- go mod init tor-scraper
-- go get golang.org/x/net/proxy
+## Kurulum ve Çalıştırma
 
-Programı çalıştır: go run main.go targets.yaml
+Sistemi çalıştırmak için bilgisayarınızda **Docker** ve **Docker Desktop** kurulu olmalıdır.
 
-Örnek targets.yaml
-- http://check.torproject.org
-- http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion
-- https://www.sibervatan.org
+1. Terminali proje dizininde açın.
+2. Aşağıdaki komutu çalıştırarak tüm servisleri başlatın:
+   ```bash
+   docker-compose up --build

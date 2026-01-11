@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dark Web CTI Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f4f6f9; }
+        .critical-high { color: red; font-weight: bold; }
+        .critical-med { color: orange; font-weight: bold; }
+        .critical-low { color: green; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-dark mb-4">
+    <div class="container-fluid">
+        <span class="navbar-brand mb-0 h1">🕵️‍♂️ Interactive Scraper Dashboard</span>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="row mb-4">
+        <div class="col-md-4">
+            <div class="card text-white bg-primary mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Toplam Kaynak</h5>
+                    <p class="card-text display-6">{{ .TotalCount }}</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-white bg-danger mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Yüksek Riskli</h5>
+                    <p class="card-text display-6">{{ .HighRiskCount }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            Son Taranan Veriler
+        </div>
+        <div class="card-body">
+            <table class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Başlık</th>
+                        <th>URL</th>
+                        <th>Puan</th>
+                        <th>Tarih</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{ range .Data }}
+                    <tr>
+                        <td>{{ .ID }}</td>
+                        <td>{{ .Title }}</td>
+                        <td style="max-width: 300px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
+                            <a href="{{ .URL }}" target="_blank">{{ .URL }}</a>
+                        </td>
+                        <td>
+                            {{ if ge .Criticality 7 }}
+                                <span class="badge bg-danger">{{ .Criticality }} / 10</span>
+                            {{ else if ge .Criticality 4 }}
+                                <span class="badge bg-warning text-dark">{{ .Criticality }} / 10</span>
+                            {{ else }}
+                                <span class="badge bg-success">{{ .Criticality }} / 10</span>
+                            {{ end }}
+                        </td>
+                        <td>{{ .ScrapedAt.Format "02 Jan 2006 15:04" }}</td>
+                    </tr>
+                    {{ end }}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
